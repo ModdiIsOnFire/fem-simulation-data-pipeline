@@ -57,6 +57,7 @@ def analyze_critical_nodes(df:pd.DataFrame, sf_threshold:float = 1.2) -> tuple[p
 
     Returns:
     pd.DataFrame: DataFrame containing critical nodes with safety factor below the threshold.
+    float: The safety factor threshold used for filtering.
     """
     df_critical = df[df['safety_factor'] < sf_threshold]  # Filtering nodes with safety factor less than threshold
     df_critical = df_critical.sort_values(by='safety_factor', ascending=True) # from worst to best
