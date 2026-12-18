@@ -1,0 +1,5 @@
+{
+    "material": "Structural Steel",
+    "yield_stress_mpa": 250.0,
+    "solver": "Ansys Mechanical (synthetic)"
+}
